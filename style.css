@@ -97,6 +97,15 @@ nav a:hover { background: #f3f4f6; }
   gap: 14px;
   margin-top: 18px;
 }
+.main-image {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px auto;
+  border-radius: 10px;
+}
+
 .card {
   display: flex;
   gap: 12px;
